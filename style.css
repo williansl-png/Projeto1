@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+.container {
+    display: flex; 
+    max-width: 1000px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+
+.sidebar {
+    width: 30%;
+    background-color: #2f80ed;
+    color: white;
+    padding: 30px;
+}
+
+.sidebar h1 {
+    font-size: 24px;
+}
+
+.cargo {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.info p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+
+.content {
+    width: 70%;
+    padding: 30px;
+}
+
+section {
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #2f80ed;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+.skills {
+    display: flex; 
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    background-color: #e0e7ff;
+    color: #2f80ed;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+}
